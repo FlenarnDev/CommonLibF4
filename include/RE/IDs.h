@@ -1289,6 +1289,32 @@ namespace RE::ID
 		inline constexpr REL::ID UpdateDisplayObject{ 2220382 };
 	}
 
+	namespace HUDCompassMarker
+	{
+		inline constexpr REL::ID SetCompassMarkerData{ 2220221 };  // 1.10.162 0x0A216C0 -> 1.11.240 0x09BB9D0
+	}
+
+	namespace HUDFloatingQuestMarkers
+	{
+		inline constexpr REL::ID UpdateFloatingQuestMarkers{ 2220476 };        // 1.10.162 0x0A36E10 -> 1.11.240 0x09C82C0
+		inline constexpr REL::ID QuestMarker_SetCompassMarkerData{ 2220478 };  // 1.10.162 0x0A373C0 -> 1.11.240 0x09C8BC0
+	}
+
+	namespace HUDMarkerData
+	{
+		inline constexpr REL::ID Ctor_Default{ 2220497 };                                 // 1.10.162 0x0A38680 -> 1.11.240 0x09C91C0
+		inline constexpr REL::ID Ctor{ 2220498 };                                         // 1.10.162 0x0A386E0 -> 1.11.240 0x09C9230
+		inline constexpr REL::ID GetMajorFrame{ 2220499 };                                // 1.10.162 0x0A38940 -> 1.11.240 0x09C94A0
+		inline constexpr REL::ID GetMinorFrame{ 2220500 };                                // 1.10.162 0x0A38A20 -> 1.11.240 0x09C9870
+		inline constexpr REL::ID GetFlashSymbolNameForMapMarker{ 2220501 };               // 1.10.162 0x0A38B10 -> 1.11.240 0x09C9B80
+		inline constexpr REL::ID CalculateQuestMarkerDisplayScale{ 2220502 };             // 1.10.162 0x0A39000 -> 1.11.240 0x09CC6E0
+		inline constexpr REL::ID CalculateLocationMarkerScale{ 2220503 };                 // 1.10.162 0x0A39060 -> 1.11.240 0x09CC740
+		inline constexpr REL::ID CalculateLocationMarkerAlpha{ 2220504 };                 // 1.10.162 0x0A390D0 -> 1.11.240 0x09CC7B0
+		inline constexpr REL::ID IsMatchFor{ 2220505 };                                   // 1.10.162 0x0A39150 -> 1.11.240 0x09CC820
+		inline constexpr REL::ID CalculateFloatingMarkerPositionAndVisiblity{ 2220506 };  // 1.10.162 0x0A39170 -> 1.11.240 0x09CC840
+		inline constexpr REL::ID CalculateFloatingQuestMarkerAlpha{ 2220507 };            // 1.10.162 0x0A392C0 -> 1.11.240 0x09CC9E0
+	}
+
 	namespace HUDMenu
 	{
 		inline constexpr REL::ID SetHUDColor{ 2248918 };
