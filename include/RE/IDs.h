@@ -1043,12 +1043,14 @@ namespace RE::ID
 
 	namespace ExamineMenu
 	{
-		inline constexpr REL::ID BuildWeaponScrappingArray{ 2223077 };
-		inline constexpr REL::ID GetSelectedIndex{ 2223022 };
-		inline constexpr REL::ID ShowConfirmMenu{ 2223081 };
-		inline constexpr REL::ID ConsumeSelectedItems{ 2223052 };
+		inline constexpr REL::ID AdjustZoom{ 2223055 };
 		inline constexpr REL::ID BuildConfirmed{ 2223013 };
+		inline constexpr REL::ID BuildWeaponScrappingArray{ 2223077 };
+		inline constexpr REL::ID ConsumeSelectedItems{ 2223052 };
 		inline constexpr REL::ID GetBuildConfirmQuestion{ 2223057 };
+		inline constexpr REL::ID GetSelectedIndex{ 2223022 };
+		inline constexpr REL::ID SetMouseRotation{ 2223069 };
+		inline constexpr REL::ID ShowConfirmMenu{ 2223081 };
 	}
 
 	namespace Explosion
@@ -1320,6 +1322,32 @@ namespace RE::ID
 		inline constexpr REL::ID UpdateDisplayObject{ 2220382 };
 	}
 
+	namespace HUDCompassMarker
+	{
+		inline constexpr REL::ID SetCompassMarkerData{ 2220221 };  // 1.10.162 0x0A216C0 -> 1.11.240 0x09BB9D0
+	}
+
+	namespace HUDFloatingQuestMarkers
+	{
+		inline constexpr REL::ID UpdateFloatingQuestMarkers{ 2220476 };        // 1.10.162 0x0A36E10 -> 1.11.240 0x09C82C0
+		inline constexpr REL::ID QuestMarker_SetCompassMarkerData{ 2220478 };  // 1.10.162 0x0A373C0 -> 1.11.240 0x09C8BC0
+	}
+
+	namespace HUDMarkerData
+	{
+		inline constexpr REL::ID Ctor_Default{ 2220497 };                                 // 1.10.162 0x0A38680 -> 1.11.240 0x09C91C0
+		inline constexpr REL::ID Ctor{ 2220498 };                                         // 1.10.162 0x0A386E0 -> 1.11.240 0x09C9230
+		inline constexpr REL::ID GetMajorFrame{ 2220499 };                                // 1.10.162 0x0A38940 -> 1.11.240 0x09C94A0
+		inline constexpr REL::ID GetMinorFrame{ 2220500 };                                // 1.10.162 0x0A38A20 -> 1.11.240 0x09C9870
+		inline constexpr REL::ID GetFlashSymbolNameForMapMarker{ 2220501 };               // 1.10.162 0x0A38B10 -> 1.11.240 0x09C9B80
+		inline constexpr REL::ID CalculateQuestMarkerDisplayScale{ 2220502 };             // 1.10.162 0x0A39000 -> 1.11.240 0x09CC6E0
+		inline constexpr REL::ID CalculateLocationMarkerScale{ 2220503 };                 // 1.10.162 0x0A39060 -> 1.11.240 0x09CC740
+		inline constexpr REL::ID CalculateLocationMarkerAlpha{ 2220504 };                 // 1.10.162 0x0A390D0 -> 1.11.240 0x09CC7B0
+		inline constexpr REL::ID IsMatchFor{ 2220505 };                                   // 1.10.162 0x0A39150 -> 1.11.240 0x09CC820
+		inline constexpr REL::ID CalculateFloatingMarkerPositionAndVisiblity{ 2220506 };  // 1.10.162 0x0A39170 -> 1.11.240 0x09CC840
+		inline constexpr REL::ID CalculateFloatingQuestMarkerAlpha{ 2220507 };            // 1.10.162 0x0A392C0 -> 1.11.240 0x09CC9E0
+	}
+
 	namespace HUDMenu
 	{
 		inline constexpr REL::ID SetHUDColor{ 2248918 };
@@ -1445,11 +1473,28 @@ namespace RE::ID
 	{
 		inline constexpr REL::ID Begin3D{ 2249084 };
 		inline constexpr REL::ID ClearModel{ 2249113 };
+		inline constexpr REL::ID Ctor{ 2249082 };
 		inline constexpr REL::ID DisableRendering{ 2249099 };
+		inline constexpr REL::ID Display{ 2249085 };
+		inline constexpr REL::ID Dtor{ 2249083 };
 		inline constexpr REL::ID EnableRendering{ 2249098 };
 		inline constexpr REL::ID End3D{ 2249086 };
+		inline constexpr REL::ID FinishItemLoadTask{ 2249120 };
+		inline constexpr REL::ID GetModelAvailable{ 2249092 };
+		inline constexpr REL::ID HandleButtonEvent{ 2249105 };
+		inline constexpr REL::ID HandleMouseMoveEvent{ 2249104 };
+		inline constexpr REL::ID HandleThumbstickEvent{ 2249103 };
+		inline constexpr REL::ID LoadInventoryItemByEntry{ 2249087 };
+		inline constexpr REL::ID LoadInventoryItemByForm{ 2249088 };
+		inline constexpr REL::ID Pan{ 2249090 };
+		inline constexpr REL::ID RotateModel{ 2249111 };
 		inline constexpr REL::ID SetModelScale{ 2249097 };
 		inline constexpr REL::ID SetModelScreenPosition{ 2249096 };
+		inline constexpr REL::ID SetupItemForDisplay{ 2249119 };
+		inline constexpr REL::ID ShouldHandleEvent{ 2249102 };
+		inline constexpr REL::ID UnloadInventoryItem{ 2249089 };
+		inline constexpr REL::ID UpdateModelTransform{ 2249117 };
+		inline constexpr REL::ID Zoom{ 2249091 };
 	}
 
 	namespace InventoryItemDisplayData
@@ -1601,6 +1646,11 @@ namespace RE::ID
 		inline constexpr REL::ID WorldPtToScreenPt3{ 2270344 };
 		inline constexpr REL::ID ViewPointToRay{ 2270338 };
 		inline constexpr REL::ID ctor{ 2270332 };
+	}
+
+	namespace NiAVObject
+	{
+		inline constexpr REL::ID GetObjectByName{ 2270108 };
 	}
 
 	namespace NiControllerManager
