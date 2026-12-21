@@ -17,9 +17,8 @@ namespace RE
 
 		[[nodiscard]] static BGSDefaultObjectManager* GetSingleton()
 		{
-			using func_t = decltype(&BGSDefaultObjectManager::GetSingleton);
-			static REL::Relocation<func_t> func{ ID::BGSDefaultObjectManager::Singleton };
-			return func();
+			static REL::Relocation<BGSDefaultObjectManager*> singleton{ ID::BGSDefaultObjectManager::Singleton };
+			return singleton.get();
 		}
 
 		[[nodiscard]] TESForm* GetDefaultObject(DEFAULT_OBJECT a_obj) const noexcept
@@ -42,7 +41,7 @@ namespace RE
 
 		// members
 		TESForm* objectArray[std::to_underlying(DEFAULT_OBJECT::kTotal)];      // 020
-		bool     objectInitArray[std::to_underlying(DEFAULT_OBJECT::kTotal)];  // C70
+		bool     objectInitArray[std::to_underlying(DEFAULT_OBJECT::kTotal)];  // C80
 	};
-	static_assert(sizeof(BGSDefaultObjectManager) == 0xE00);
+	static_assert(sizeof(BGSDefaultObjectManager) == 0xE10);
 }

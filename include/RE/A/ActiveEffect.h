@@ -6,10 +6,12 @@
 #include "RE/B/BSSimpleList.h"
 #include "RE/B/BSSoundHandle.h"
 #include "RE/E/ENUM_FORM_ID.h"
+#include "RE/E/ENUM_TYPE_ID.h"
 #include "RE/N/NiPointer.h"
 
 namespace RE
 {
+	class Actor;
 	class MagicTarget;
 	class NiNode;
 	class ReferenceEffect;
@@ -26,6 +28,7 @@ namespace RE
 		static constexpr auto RTTI{ RTTI::ActiveEffect };
 		static constexpr auto VTABLE{ VTABLE::ActiveEffect };
 		static constexpr auto FORM_ID{ ENUM_FORM_ID::kActiveEffect };
+		static constexpr auto TYPE_ID{ BSScript::kActiveMagicEffect };
 
 		enum class Flags : std::uint32_t
 		{
@@ -61,8 +64,10 @@ namespace RE
 			return func(this);
 		}
 
+		[[nodiscard]] Actor* GetTargetActor();
+
 		// members
-		ActiveEffectReferenceEffectController hitEffectController;  // 0C
+		ActiveEffectReferenceEffectController hitEffectController;  // 10
 		BSSoundHandle                         persistentSound;      // 30
 		ActorHandle                           caster;               // 38
 		NiPointer<NiNode>                     sourceNode;           // 40
@@ -72,11 +77,11 @@ namespace RE
 		TESBoundObject*                       source;               // 60
 		BSSimpleList<ReferenceEffect*>*       hitEffects;           // 68
 		MagicItem*                            displacementSpell;    // 70
-		float                                 elapsedSeconds;       // 74
-		float                                 duration;             // 78
-		float                                 magnitude;            // 7C
-		REX::TEnumSet<Flags, std::uint32_t>   flags;                // 80
-		ConditionStatus                       conditionStatus;      // 84
+		float                                 elapsedSeconds;       // 78
+		float                                 duration;             // 7C
+		float                                 magnitude;            // 80
+		REX::TEnumSet<Flags, std::uint32_t>   flags;                // 84
+		ConditionStatus                       conditionStatus;      // 88
 		std::uint16_t                         uniqueID;             // 8C
 		MagicSystem::CastingSource            castingSource;        // 90
 	};

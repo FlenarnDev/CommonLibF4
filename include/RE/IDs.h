@@ -4,7 +4,7 @@ namespace RE::ID
 {
 	namespace ActiveEffect
 	{
-		inline constexpr REL::ID CheckDisplacementSpellOnTarget{ 0 };  // 1415178 - inlined
+		inline constexpr REL::ID CheckDisplacementSpellOnTarget{ 2226001 };
 	}
 
 	namespace Actor
@@ -18,10 +18,12 @@ namespace RE::ID
 		inline constexpr REL::ID GetClosestBone{ 2230051 };
 		inline constexpr REL::ID GetCollisionFilter{ 2277949 };
 		inline constexpr REL::ID GetCombatStyle{ 2231053 };
+		inline constexpr REL::ID GetCurrentAmmoCount{ 2229950 };
 		inline constexpr REL::ID SetCurrentAmmoCount{ 2229952 };
 		inline constexpr REL::ID GetCurrentCollisionGroup{ 2229993 };
 		inline constexpr REL::ID GetCurrentFireLocation{ 2231167 };
 		inline constexpr REL::ID GetDesiredSpeed{ 2230410 };
+		inline constexpr REL::ID GetEquippedItemHealth{ 2231099 };
 		inline constexpr REL::ID GetGhost{ 2229668 };
 		inline constexpr REL::ID GetHostileToActor{ 2229968 };
 		inline constexpr REL::ID GetMountHandle{ 2231230 };
@@ -41,6 +43,7 @@ namespace RE::ID
 		inline constexpr REL::ID IsQuadruped{ 2229614 };
 		inline constexpr REL::ID IsSneaking{ 2207655 };
 		inline constexpr REL::ID Move{ 2229934 };
+		inline constexpr REL::ID OnMagazineEmpty{ 2231137 };
 		inline constexpr REL::ID PerformAction{ 2231177 };
 		inline constexpr REL::ID PlaySoundByEditorName{ 2230172 };
 		inline constexpr REL::ID RemovePerk{ 2230122 };
@@ -77,6 +80,7 @@ namespace RE::ID
 		inline constexpr REL::ID EquipObject{ 2231392 };
 		inline constexpr REL::ID UnequipObject{ 2231395 };
 		inline constexpr REL::ID UnequipItem{ 2231399 };
+		inline constexpr REL::ID CanEquip{ 2231405 };
 	}
 
 	namespace ActorUtils
@@ -166,10 +170,12 @@ namespace RE::ID
 	{
 		inline constexpr REL::ID GetSoundDescriptor{ 2214758 };
 		inline constexpr REL::ID GetUIOutputModel{ 2214800 };
+		inline constexpr REL::ID PlaySoundDescriptor{ 2214755 };
 	}
 
 	namespace BGSConstructibleObject
 	{
+		inline constexpr REL::ID FindRecipeForCreatedForm{ 2197324 };
 		inline constexpr REL::ID PlayerPassesConditions{ 2197318 };
 	}
 
@@ -193,7 +199,7 @@ namespace RE::ID
 
 	namespace BGSDefaultObjectManager
 	{
-		inline constexpr REL::ID Singleton{ 2192850 };
+		inline constexpr REL::ID Singleton{ 4796209 };
 	}
 
 	namespace BGSDynamicPersistenceManager
@@ -244,6 +250,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::ID AddItem1{ 2194159 };
 		inline constexpr REL::ID AddItem2{ 2194160 };
+		inline constexpr REL::ID AddStack{ 2194191 };
 		inline constexpr REL::ID BuildFromContainer{ 2194158 };
 		inline constexpr REL::ID Clear{ 2194162 };
 		inline constexpr REL::ID ctor{ 2194153 };
@@ -278,6 +285,11 @@ namespace RE::ID
 	namespace BGSLocalizedStringDL
 	{
 		inline constexpr REL::ID GetText{ 2194238 };
+	}
+
+	namespace BGSLocalizedStringIL
+	{
+		inline constexpr REL::ID LookupByID{ 2194243 };
 	}
 
 	namespace BGSMessage
@@ -501,6 +513,11 @@ namespace RE::ID
 		inline constexpr REL::ID SetCollisionGroup{ 2277722 };
 		inline constexpr REL::ID SetDismemberedLimb{ 2277726 };
 		inline constexpr REL::ID SetMotion{ 2277723 };
+	}
+
+	namespace BipedAnim
+	{
+		inline constexpr REL::ID SetObjectGraphVariableInt{ 2194367 };
 	}
 
 	namespace BIPOBJECT
@@ -749,9 +766,9 @@ namespace RE::ID
 		inline constexpr REL::ID UnbindObject{ 2314372 };
 	}
 
-	namespace BSScriptUtil
+	namespace BSScript_ZeroFunctionArguments
 	{
-		inline constexpr REL::ID BaseObjectName{ 2702269 };
+		inline constexpr REL::ID ZeroFunctionArguments{ 2314598 };
 	}
 
 	namespace BSShaderProperty
@@ -949,6 +966,7 @@ namespace RE::ID
 	namespace Console
 	{
 		inline constexpr REL::ID ExecuteCommand{ 2248537 };
+		inline constexpr REL::ID RunQueuedCommands{ 2248538 };
 		inline constexpr REL::ID GetCurrentPickIndex{ 2701382 };
 		inline constexpr REL::ID GetPickRef{ 2701395 };
 		inline constexpr REL::ID GetPickRefs{ 2701391 };
@@ -1035,6 +1053,13 @@ namespace RE::ID
 		inline constexpr REL::ID ShowConfirmMenu{ 2223081 };
 	}
 
+	namespace Explosion
+	{
+		inline constexpr REL::ID GetActorOwner{ 2236659 };
+		inline constexpr REL::ID GetDamage{ 2236658 };
+		inline constexpr REL::ID ProcessTargets{ 2236664 };
+	}
+
 	namespace ExteriorCellSingleton
 	{
 		inline constexpr REL::ID Singleton{ 4796370 };
@@ -1056,6 +1081,7 @@ namespace RE::ID
 		inline constexpr REL::ID ClearFavorite{ 2190191 };
 		inline constexpr REL::ID IsFavorite{ 2190189 };
 		inline constexpr REL::ID IsDamaged{ 2190224 };
+		inline constexpr REL::ID IsItemBroken{ 2190223 };
 		inline constexpr REL::ID CompareList{ 2190098 };
 		inline constexpr REL::ID SetFavorite{ 2190188 };
 		inline constexpr REL::ID GetPrimitive{ 2190427 };
@@ -1144,6 +1170,11 @@ namespace RE::ID
 	namespace GridCellArray
 	{
 		inline constexpr REL::ID Get{ 2194566 };
+	}
+
+	namespace HitData
+	{
+		inline constexpr REL::ID ApplyDamageTypes{ 2236861 };
 	}
 
 	namespace hkContainerHeapAllocator
@@ -1334,6 +1365,11 @@ namespace RE::ID
 		inline constexpr REL::ID GetEventSource{ 4801988 };
 	}
 
+	namespace HUDQuickContainerDataModel
+	{
+		inline constexpr REL::ID AddItemRows{ 2221647 };
+	}
+
 	namespace IAnimationGraphManagerHolder
 	{
 		inline constexpr REL::ID SetGraphVariableBool{ 2214543 };
@@ -1488,6 +1524,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::ID StartTestingLoadMenu{ 2249224 };
 		inline constexpr REL::ID PopulateLoadScreens{ 2249232 };
+		inline constexpr REL::ID CollectLoadScreens{ 2249240 };
 	}
 
 	namespace LockpickingMenu
@@ -1500,6 +1537,11 @@ namespace RE::ID
 	namespace LocksPicked
 	{
 		inline constexpr REL::ID GetEventSource{ 2249292 };
+	}
+
+	namespace MagicCaster
+	{
+		inline constexpr REL::ID Cast{ 2226296 };
 	}
 
 	namespace MagicTarget
@@ -1554,7 +1596,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::ID Singleton{ 4803837 };
 		inline constexpr REL::ID CenterCursor{ 2287473 };
-		inline constexpr REL::ID RegisterCursor{ 2287475 };
+		inline constexpr REL::ID RegisterCursor{ 2287485 };
 		inline constexpr REL::ID SetCursorConstraintsRaw{ 2287480 };
 		inline constexpr REL::ID UnregisterCursor{ 2287486 };
 		inline constexpr REL::ID PipboyConstraintTLX{ 280077 };
@@ -1581,6 +1623,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::ID Singleton{ 4796373 };
 		inline constexpr REL::ID Create{ 2249456 };
+		inline constexpr REL::ID QueueMessage{ 2249457 };
 	}
 
 	namespace Moon
@@ -2370,6 +2413,7 @@ namespace RE::ID
 
 	namespace TESObjectWEAP
 	{
+		inline constexpr REL::ID GetProjectile{ 2198934 };
 		inline constexpr REL::ID GetMeleeAttackSpeed{ 2198957 };
 		inline constexpr REL::ID GetMeleeAttackSpeedLabel{ 2198959 };
 		inline constexpr REL::ID Fire{ 2198960 };
@@ -2512,7 +2556,7 @@ namespace RE::ID
 		inline constexpr REL::ID UnregisterForItemPlaced{ 2194927 };
 		inline constexpr REL::ID UnregisterForWorkshopModeEvent{ 2194947 };
 		inline constexpr REL::ID UpdateActiveEdit{ 2195210 };
-		inline constexpr REL::ID WorkshopCanShowRecipe{ 2195115 };
+		inline constexpr REL::ID WorkshopCanShowRecipe{ 2194978 };
 		inline constexpr REL::ID CurrentPlacementItemData{ 4797261 };
 		inline constexpr REL::ID CurrentRow{ 4797160 };
 		inline constexpr REL::ID PlacementItem{ 4797235 };
