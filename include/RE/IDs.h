@@ -1025,12 +1025,14 @@ namespace RE::ID
 
 	namespace ExamineMenu
 	{
-		inline constexpr REL::ID BuildWeaponScrappingArray{ 2223077 };
-		inline constexpr REL::ID GetSelectedIndex{ 2223022 };
-		inline constexpr REL::ID ShowConfirmMenu{ 2223081 };
-		inline constexpr REL::ID ConsumeSelectedItems{ 2223052 };
+		inline constexpr REL::ID AdjustZoom{ 2223055 };
 		inline constexpr REL::ID BuildConfirmed{ 2223013 };
+		inline constexpr REL::ID BuildWeaponScrappingArray{ 2223077 };
+		inline constexpr REL::ID ConsumeSelectedItems{ 2223052 };
 		inline constexpr REL::ID GetBuildConfirmQuestion{ 2223057 };
+		inline constexpr REL::ID GetSelectedIndex{ 2223022 };
+		inline constexpr REL::ID SetMouseRotation{ 2223069 };
+		inline constexpr REL::ID ShowConfirmMenu{ 2223081 };
 	}
 
 	namespace ExteriorCellSingleton
@@ -1435,11 +1437,28 @@ namespace RE::ID
 	{
 		inline constexpr REL::ID Begin3D{ 2249084 };
 		inline constexpr REL::ID ClearModel{ 2249113 };
+		inline constexpr REL::ID Ctor{ 2249082 };
 		inline constexpr REL::ID DisableRendering{ 2249099 };
+		inline constexpr REL::ID Display{ 2249085 };
+		inline constexpr REL::ID Dtor{ 2249083 };
 		inline constexpr REL::ID EnableRendering{ 2249098 };
 		inline constexpr REL::ID End3D{ 2249086 };
+		inline constexpr REL::ID FinishItemLoadTask{ 2249120 };
+		inline constexpr REL::ID GetModelAvailable{ 2249092 };
+		inline constexpr REL::ID HandleButtonEvent{ 2249105 };
+		inline constexpr REL::ID HandleMouseMoveEvent{ 2249104 };
+		inline constexpr REL::ID HandleThumbstickEvent{ 2249103 };
+		inline constexpr REL::ID LoadInventoryItemByEntry{ 2249087 };
+		inline constexpr REL::ID LoadInventoryItemByForm{ 2249088 };
+		inline constexpr REL::ID Pan{ 2249090 };
+		inline constexpr REL::ID RotateModel{ 2249111 };
 		inline constexpr REL::ID SetModelScale{ 2249097 };
 		inline constexpr REL::ID SetModelScreenPosition{ 2249096 };
+		inline constexpr REL::ID SetupItemForDisplay{ 2249119 };
+		inline constexpr REL::ID ShouldHandleEvent{ 2249102 };
+		inline constexpr REL::ID UnloadInventoryItem{ 2249089 };
+		inline constexpr REL::ID UpdateModelTransform{ 2249117 };
+		inline constexpr REL::ID Zoom{ 2249091 };
 	}
 
 	namespace InventoryItemDisplayData
@@ -1584,6 +1603,11 @@ namespace RE::ID
 		inline constexpr REL::ID WorldPtToScreenPt3{ 2270344 };
 		inline constexpr REL::ID ViewPointToRay{ 2270338 };
 		inline constexpr REL::ID ctor{ 2270332 };
+	}
+
+	namespace NiAVObject
+	{
+		inline constexpr REL::ID GetObjectByName{ 2270108 };
 	}
 
 	namespace NiControllerManager
