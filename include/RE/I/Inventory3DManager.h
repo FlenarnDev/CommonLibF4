@@ -13,8 +13,14 @@
 
 namespace RE
 {
+	class ButtonEvent;
 	class ExtraDataList;
+	class InputEvent;
+	class InventoryUserUIInterfaceEntry;
 	class LoadedInventoryModel;
+	class MouseMoveEvent;
+	class NiPoint2;
+	class ThumbstickEvent;
 
 	namespace nsInventory3DManager
 	{
@@ -49,6 +55,13 @@ namespace RE
 			return func(this, a_userID);
 		}
 
+		void Display()
+		{
+			using func_t = decltype(&Inventory3DManager::Display);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::Display };
+			return func(this);
+		}
+
 		void EnableRendering(const BSFixedString& a_userID)
 		{
 			using func_t = decltype(&Inventory3DManager::EnableRendering);
@@ -63,6 +76,69 @@ namespace RE
 			return func(this);
 		}
 
+		void FinishItemLoadTask()
+		{
+			using func_t = decltype(&Inventory3DManager::FinishItemLoadTask);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::FinishItemLoadTask };
+			return func(this);
+		}
+
+		[[nodiscard]] bool GetModelAvailable()
+		{
+			using func_t = decltype(&Inventory3DManager::GetModelAvailable);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::GetModelAvailable };
+			return func(this);
+		}
+
+		void HandleButtonEvent(ButtonEvent* a_event)
+		{
+			using func_t = decltype(&Inventory3DManager::HandleButtonEvent);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::HandleButtonEvent };
+			return func(this, a_event);
+		}
+
+		void HandleMouseMoveEvent(MouseMoveEvent* a_event)
+		{
+			using func_t = decltype(&Inventory3DManager::HandleMouseMoveEvent);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::HandleMouseMoveEvent };
+			return func(this, a_event);
+		}
+
+		void HandleThumbstickEvent(ThumbstickEvent* a_event)
+		{
+			using func_t = decltype(&Inventory3DManager::HandleThumbstickEvent);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::HandleThumbstickEvent };
+			return func(this, a_event);
+		}
+
+		void LoadInventoryItem(InventoryUserUIInterfaceEntry* a_entry)
+		{
+			using func_t = void (*)(Inventory3DManager*, InventoryUserUIInterfaceEntry*);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::LoadInventoryItemByEntry };
+			return func(this, a_entry);
+		}
+
+		void LoadInventoryItem(TESForm* a_form, ExtraDataList* a_extraList, std::uint32_t a_stackIndex)
+		{
+			using func_t = void (*)(Inventory3DManager*, TESForm*, ExtraDataList*, std::uint32_t);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::LoadInventoryItemByForm };
+			return func(this, a_form, a_extraList, a_stackIndex);
+		}
+
+		void Pan(NiPoint2* a_delta)
+		{
+			using func_t = decltype(&Inventory3DManager::Pan);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::Pan };
+			return func(this, a_delta);
+		}
+
+		void RotateModel(NiPoint2* a_delta)
+		{
+			using func_t = decltype(&Inventory3DManager::RotateModel);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::RotateModel };
+			return func(this, a_delta);
+		}
+
 		void SetModelScale(float a_scale)
 		{
 			using func_t = decltype(&Inventory3DManager::SetModelScale);
@@ -75,6 +151,41 @@ namespace RE
 			using func_t = decltype(&Inventory3DManager::SetModelScreenPosition);
 			static REL::Relocation<func_t> func{ ID::Inventory3DManager::SetModelScreenPosition };
 			return func(this, a_position, a_screenCoords);
+		}
+
+		void SetupItemForDisplay(TESForm* a_form)
+		{
+			using func_t = decltype(&Inventory3DManager::SetupItemForDisplay);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::SetupItemForDisplay };
+			return func(this, a_form);
+		}
+
+		[[nodiscard]] bool ShouldHandleEvent(InputEvent* a_event)
+		{
+			using func_t = decltype(&Inventory3DManager::ShouldHandleEvent);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::ShouldHandleEvent };
+			return func(this, a_event);
+		}
+
+		void UnloadInventoryItem()
+		{
+			using func_t = decltype(&Inventory3DManager::UnloadInventoryItem);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::UnloadInventoryItem };
+			return func(this);
+		}
+
+		void UpdateModelTransform(LoadedInventoryModel* a_model, float a_deltaTime)
+		{
+			using func_t = decltype(&Inventory3DManager::UpdateModelTransform);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::UpdateModelTransform };
+			return func(this, a_model, a_deltaTime);
+		}
+
+		void Zoom(float a_delta)
+		{
+			using func_t = decltype(&Inventory3DManager::Zoom);
+			static REL::Relocation<func_t> func{ ID::Inventory3DManager::Zoom };
+			return func(this, a_delta);
 		}
 
 		// members
