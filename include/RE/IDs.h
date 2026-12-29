@@ -1322,9 +1322,23 @@ namespace RE::ID
 		inline constexpr REL::ID UpdateDisplayObject{ 2220382 };
 	}
 
+	namespace HUDCompassBase
+	{
+		inline constexpr REL::ID UpdateDisplayObject{ 2717198 };          // 1.10.162 0x0A1BCF0 -> 1.11.240 0x09B8790
+		inline constexpr REL::ID ProcessCompassMarkerFunctor{ 2220157 };  // 1.10.162 0x0A1BE10 -> 1.11.240 0x09B8880
+		inline constexpr REL::ID UpdateCompassDirection{ 2220164 };       // 1.10.162 0x0A1C8E0 -> 1.11.240 0x09B9CF0
+	}
+
+	namespace HUDCompassMarkerBase
+	{
+		inline constexpr REL::ID UpdateCompassMarkerDisplay{ 2220216 };  // 1.10.162 0x0A21260 -> 1.11.240 0x09BB5D0
+	}
+
 	namespace HUDCompassMarker
 	{
-		inline constexpr REL::ID SetCompassMarkerData{ 2220221 };  // 1.10.162 0x0A216C0 -> 1.11.240 0x09BB9D0
+		inline constexpr REL::ID Ctor{ 2220220 };                         // 1.10.162 0x0A21620 -> 1.11.240 0x09BB930
+		inline constexpr REL::ID SetCompassMarkerData{ 2220221 };         // 1.10.162 0x0A216C0 -> 1.11.240 0x09BB9D0
+		inline constexpr REL::ID SetCompassMarkerDataInvalid{ 2220222 };  // 1.10.162 0x0A21D80 -> 1.11.240 0x09BC040
 	}
 
 	namespace HUDFloatingQuestMarkers
